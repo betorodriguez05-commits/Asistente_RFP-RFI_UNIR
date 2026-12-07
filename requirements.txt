@@ -1,0 +1,17 @@
+chromadb
+sentence-transformers
+pypdf
+pymupdf
+python-docx
+openpyxl
+requests
+pytesseract
+matplotlib
+ipywidgets
+pandas
+numpy
+scikit-learn
+scipy
+joblib
+pillow
+voila
